@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produtos - Buy4Cheap</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+    <h1>Buy4Cheap</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Produtos</a>
+        <a href="offers.html">Ofertas</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contato</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h2>Produtos em Destaque</h2>
+    <p>Aqui você encontra as melhores ofertas da internet!</p>
+</section>
+
+<section class="product-grid">
+    <div class="product-card">
+        <img src="https://via.placeholder.com/300" alt="produto">
+        <h3>Produto Genérico 1</h3>
+        <p>Descrição breve do produto.</p>
+        <div class="price">R$ 109,90</div>
+        <a class="button" href="#" onclick="addToCart('Produto Genérico 1', 109.9)">Comprar agora</a>
+    </div>
+    <div class="product-card">
+        <img src="https://via.placeholder.com/300" alt="produto">
+        <h3>Produto Genérico 2</h3>
+        <p>Descrição breve do produto.</p>
+        <div class="price">R$ 79,90</div>
+        <a class="button" href="#" onclick="addToCart('Produto Genérico 2', 79.9)">Comprar agora</a>
+    </div>
+    <div class="product-card">
+        <img src="https://via.placeholder.com/300" alt="produto">
+        <h3>Produto Genérico 3</h3>
+        <p>Descrição breve do produto.</p>
+        <div class="price">R$ 129,90</div>
+        <a class="button" href="#" onclick="addToCart('Produto Genérico 3', 129.9)">Comprar agora</a>
+    </div>
+</section>
+
+<section class="cart-preview" id="cart-preview" style="display:none">
+  <h3>Carrinho</h3>
+  <div id="cart-items"></div>
+  <div id="cart-total"></div>
+  <a class="button" id="checkout-btn" href="#" onclick="checkout()">Finalizar compra</a>
+</section>
+
+<footer>
+    © 2025 Buy4Cheap - Todos os direitos reservados.
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

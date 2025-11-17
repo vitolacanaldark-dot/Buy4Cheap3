@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buy4Cheap - Compre barato no lugar certo!</title>
+<meta name="description" content="Buy4Cheap - Produtos variados com as melhores promoções e preços baixos. Compra segura, envio rastreável.">
+<meta name="keywords" content="compras, barato, promoções, ofertas, Buy4Cheap">
+<link rel="stylesheet" href="assets/style.css">
+
+<!-- Open Graph / Social -->
+<meta property="og:title" content="Buy4Cheap — Compre barato no lugar certo!">
+<meta property="og:description" content="Produtos variados com as melhores promoções!">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:url" content="">
+
+</head>
+<body>
+
+<header>
+    <h1>Buy4Cheap</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Produtos</a>
+        <a href="offers.html">Ofertas</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Compre barato no lugar certo!</h2>
+    <p>Produtos variados com as melhores promoções!</p>
+    <a class="button" href="products.html">Ver ofertas 🔥</a>
+</section>
+
+<section class="features">
+    <div>
+        <h3>💰 Preços Baixos</h3>
+        <p>Promoções exclusivas e descontos imperdíveis.</p>
+    </div>
+    <div>
+        <h3>🚚 Envio Seguro</h3>
+        <p>Rastreamento garantido e suporte rápido.</p>
+    </div>
+    <div>
+        <h3>📞 Suporte Humanizado</h3>
+        <p>Atendimento via WhatsApp.</p>
+    </div>
+</section>
+
+<section class="newsletter">
+  <div class="newsletter-box">
+    <h3>Receba cupons e ofertas</h3>
+    <p>Cadastre seu e-mail e ganhe 5% de desconto na primeira compra.</p>
+    <form id="newsletter-form">
+      <input type="email" id="newsletter-email" placeholder="seuemail@exemplo.com" required>
+      <button class="button" type="submit">Quero desconto</button>
+    </form>
+    <p id="newsletter-msg" class="muted"></p>
+  </div>
+</section>
+
+<section class="highlights">
+  <h2>Ofertas em destaque</h2>
+  <div class="product-grid">
+    <div class="product-card">
+        <img src="https://via.placeholder.com/300" alt="produto">
+        <h3>Produto Genérico 1</h3>
+        <p>Descrição breve do produto.</p>
+        <a class="button" href="#" onclick="addToCart('Produto Genérico 1', 109.9)">Comprar agora</a>
+    </div>
+    <div class="product-card">
+        <img src="https://via.placeholder.com/300" alt="produto">
+        <h3>Produto Genérico 2</h3>
+        <p>Descrição breve do produto.</p>
+        <a class="button" href="#" onclick="addToCart('Produto Genérico 2', 79.9)">Comprar agora</a>
+    </div>
+    <div class="product-card">
+        <img src="https://via.placeholder.com/300" alt="produto">
+        <h3>Produto Genérico 3</h3>
+        <p>Descrição breve do produto.</p>
+        <a class="button" href="#" onclick="addToCart('Produto Genérico 3', 129.9)">Comprar agora</a>
+    </div>
+  </div>
+</section>
+
+<!-- Popup discount (will appear after few seconds) -->
+<div id="popup" class="popup-hidden">
+  <div class="popup-box">
+    <button class="popup-close" onclick="closePopup()">✕</button>
+    <h3>Desconto especial</h3>
+    <p>Use o cupom <strong>BUY4C10</strong> e ganhe 10% na próxima compra!</p>
+    <form id="popup-form">
+      <input type="email" id="popup-email" placeholder="seuemail@exemplo.com" required>
+      <button class="button" type="submit">Receber cupom</button>
+    </form>
+    <p id="popup-msg" class="muted"></p>
+  </div>
+</div>
+
+<footer>
+    <div>© 2025 Buy4Cheap - Todos os direitos reservados.</div>
+    <div><a href="policies.html">Política & Termos</a></div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
